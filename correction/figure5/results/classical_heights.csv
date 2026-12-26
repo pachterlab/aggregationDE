@@ -1,0 +1,69 @@
+group,GO,term,n,method,x,top,bottom,height
+1,GO:0002253,activation of immune response,282,Gene,844,3386,3575,0.5631033
+1,GO:0002253,activation of immune response,282,TCC,942,3057,3575,1.5433202
+1,GO:0002253,activation of immune response,282,Tx,1040,3457,3575,0.3515672
+1,GO:0002253,activation of immune response,282,Sidak,1138,3411,3575,0.4886188
+2,GO:0002218,activation of innate immune response,116,Gene,1280,3330,3575,0.7299488
+2,GO:0002218,activation of innate immune response,116,TCC,1378,3028,3575,1.6297223
+2,GO:0002218,activation of innate immune response,116,Tx,1476,3575,3575,0.0
+2,GO:0002218,activation of innate immune response,116,Sidak,1574,3575,3575,0.0
+3,GO:0002312,B cell activation involved in immune response,70,Gene,1716,3272,3575,0.9027529
+3,GO:0002312,B cell activation involved in immune response,70,TCC,1814,3421,3575,0.4588249
+3,GO:0002312,B cell activation involved in immune response,70,Tx,1912,2993,3575,1.7340007
+3,GO:0002312,B cell activation involved in immune response,70,Sidak,2010,2973,3575,1.7935884
+4,GO:0002757,immune response-activating signal transduction,234,Gene,2152,3364,3575,0.6286497
+4,GO:0002757,immune response-activating signal transduction,234,TCC,2250,2833,3575,2.2107019
+4,GO:0002757,immune response-activating signal transduction,234,Tx,2348,3418,3575,0.4677631
+4,GO:0002757,immune response-activating signal transduction,234,Sidak,2446,3379,3575,0.583959
+5,GO:0002764,immune response-regulating signaling pathway,246,Gene,2588,3418,3575,0.4677631
+5,GO:0002764,immune response-regulating signaling pathway,246,TCC,2686,2941,3575,1.8889286
+5,GO:0002764,immune response-regulating signaling pathway,246,Tx,2784,3457,3575,0.3515672
+5,GO:0002764,immune response-regulating signaling pathway,246,Sidak,2882,3423,3575,0.4528662
+6,GO:0002520,immune system development,920,Gene,3024,1404,3575,6.4682398
+6,GO:0002520,immune system development,920,TCC,3122,724,3575,8.49422
+6,GO:0002520,immune system development,920,Tx,3220,257,3575,9.8855917
+6,GO:0002520,immune system development,920,Sidak,3318,917,3575,7.9191991
+7,GO:0002376,immune system process,2143,Gene,3460,2163,3575,4.2068883
+7,GO:0002376,immune system process,2143,TCC,3558,1781,3575,5.3450125
+7,GO:0002376,immune system process,2143,Tx,3656,1327,3575,6.6976522
+7,GO:0002376,immune system process,2143,Sidak,3754,1911,3575,4.9576928
+8,GO:0002758,innate immune response-activating signal transduction,109,Gene,3896,3329,3575,0.7329281
+8,GO:0002758,innate immune response-activating signal transduction,109,TCC,3994,2975,3575,1.7876296
+8,GO:0002758,innate immune response-activating signal transduction,109,Tx,4092,3575,3575,0.0
+8,GO:0002758,innate immune response-activating signal transduction,109,Sidak,4190,3575,3575,0.0
+9,GO:0002227,innate immune response in mucosa,15,Gene,4332,2889,3575,2.0438565
+9,GO:0002227,innate immune response in mucosa,15,TCC,4430,3005,3575,1.6982481
+9,GO:0002227,innate immune response in mucosa,15,Tx,4528,2755,3575,2.4430938
+9,GO:0002227,innate immune response in mucosa,15,Sidak,4626,2663,3575,2.717197
+10,GO:0002385,mucosal immune response,26,Gene,4768,3264,3575,0.926588
+10,GO:0002385,mucosal immune response,26,TCC,4866,3291,3575,0.8461447
+10,GO:0002385,mucosal immune response,26,Tx,4964,3160,3575,1.2364438
+10,GO:0002385,mucosal immune response,26,Sidak,5062,3086,3575,1.4569181
+11,GO:0002683,negative regulation of immune system process,383,Gene,5204,1878,3575,5.0560124
+11,GO:0002683,negative regulation of immune system process,383,TCC,5302,1847,3575,5.1483733
+11,GO:0002683,negative regulation of immune system process,383,Tx,5400,1630,3575,5.7948993
+11,GO:0002683,negative regulation of immune system process,383,Sidak,5498,1813,3575,5.2496723
+12,GO:0002829,negative regulation of type 2 immune response,11,Gene,5639,2610,3575,2.8751043
+12,GO:0002829,negative regulation of type 2 immune response,11,TCC,5738,2940,3575,1.891908
+12,GO:0002829,negative regulation of type 2 immune response,11,Tx,5836,2775,3575,2.3835061
+12,GO:0002829,negative regulation of type 2 immune response,11,Sidak,5934,2695,3575,2.6218568
+13,GO:0002251,organ or tissue specific immune response,27,Gene,6075,3284,3575,0.8670004
+13,GO:0002251,organ or tissue specific immune response,27,TCC,6173,3316,3575,0.7716601
+13,GO:0002251,organ or tissue specific immune response,27,Tx,6272,3183,3575,1.167918
+13,GO:0002251,organ or tissue specific immune response,27,Sidak,6370,3111,3575,1.3824336
+14,GO:0002821,positive regulation of adaptive immune response,94,Gene,6511,3250,3575,0.9682994
+14,GO:0002821,positive regulation of adaptive immune response,94,TCC,6609,3282,3575,0.8729591
+14,GO:0002821,positive regulation of adaptive immune response,94,Tx,6708,3148,3575,1.2721964
+14,GO:0002821,positive regulation of adaptive immune response,94,Sidak,6806,3186,3575,1.1589799
+15,GO:0002684,positive regulation of immune system process,730,Gene,6947,3346,3575,0.6822786
+15,GO:0002684,positive regulation of immune system process,730,TCC,7045,3112,3575,1.3794542
+15,GO:0002684,positive regulation of immune system process,730,Tx,7143,3215,3575,1.0725778
+15,GO:0002684,positive regulation of immune system process,730,Sidak,7242,3283,3575,0.8699797
+16,GO:0002819,regulation of adaptive immune response,138,Gene,7383,3165,3575,1.2215469
+16,GO:0002819,regulation of adaptive immune response,138,TCC,7481,3276,3575,0.8908354
+16,GO:0002819,regulation of adaptive immune response,138,Tx,7579,3126,3575,1.3377428
+16,GO:0002819,regulation of adaptive immune response,138,Sidak,7678,3122,3575,1.3496604
+17,GO:0002682,regulation of immune system process,1158,Gene,7819,2326,3575,3.721249
+17,GO:0002682,regulation of immune system process,1158,TCC,7917,2360,3575,3.6199499
+17,GO:0002682,regulation of immune system process,1158,Tx,8015,1485,3575,6.2269098
+17,GO:0002682,regulation of immune system process,1158,Sidak,8113,2042,3575,4.5673936

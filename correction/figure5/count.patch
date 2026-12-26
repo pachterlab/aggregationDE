@@ -1,0 +1,13 @@
+diff --git a/src/ProcessReads.cpp b/src/ProcessReads.cpp
+index d36bef9..30ea8b6 100644
+--- a/src/ProcessReads.cpp
++++ b/src/ProcessReads.cpp
+@@ -306,7 +306,7 @@ void MasterProcessor::processReads() {
+           }
+           int ec = tc.findEC(t.first);
+           assert(ec != -1);
+-          ++c[ec];
++          c[ec] += t.second;
+         }
+       }
+     } else {

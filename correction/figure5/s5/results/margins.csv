@@ -1,0 +1,9 @@
+"method","mode","published_K","new_K","hits_match","reconstructed","original_adjusted","new_adjusted","same_set"
+"Gene","stock",2654,2652,16,17,1,1,TRUE
+"Sidak","stock",1953,1946,8,15,2,2,TRUE
+"Tx","stock",2207,2188,6,15,4,4,TRUE
+"TCC","stock",4105,4076,3,17,2,3,FALSE
+"Gene","fixed",2654,2652,16,17,1,1,TRUE
+"Sidak","fixed",1953,1946,8,15,2,2,TRUE
+"Tx","fixed",2207,2188,6,15,4,4,TRUE
+"TCC","fixed",4105,4111,5,17,2,3,FALSE
